@@ -1,9 +1,15 @@
 package net.omaima.virementserivce.aggregates;
 
+import net.omaima.virementserivce.commands.CancelVirementCommand;
 import net.omaima.virementserivce.commands.CreateVirementCommand;
+import net.omaima.virementserivce.commands.ExecuteVirementCommand;
+import net.omaima.virementserivce.commands.RejectVirementCommand;
 import net.omaima.virementserivce.enums.EtatVirement;
 import net.omaima.virementserivce.enums.TypeVirement;
+import net.omaima.virementserivce.events.VirementCanceledEvent;
 import net.omaima.virementserivce.events.VirementCreatedEvent;
+import net.omaima.virementserivce.events.VirementExecutedEvent;
+import net.omaima.virementserivce.events.VirementRejectedEvent;
 import org.axonframework.commandhandling.CommandHandler;
 import org.axonframework.eventsourcing.EventSourcingHandler;
 import org.axonframework.modelling.command.AggregateIdentifier;
