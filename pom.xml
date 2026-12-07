@@ -25,6 +25,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <spring-cloud.version>2023.0.1</spring-cloud.version>
         <axon.version>4.9.3</axon.version>
+        <lombok.version>1.18.48</lombok.version>
     </properties>
 
 
