@@ -1,9 +1,14 @@
 package net.omaima.beneficiareservice.aggregate;
 
 import net.omaima.beneficiareservice.commands.CreateBeneficiaireCommand;
+import net.omaima.beneficiareservice.commands.DeleteBeneficiaireCommand;
 import net.omaima.beneficiareservice.commands.UpdateBeneficiaireCommand;
 import net.omaima.beneficiareservice.enums.TypePersonne;
+import net.omaima.beneficiareservice.events.BeneficiaireCreatedEvent;
+import net.omaima.beneficiareservice.events.BeneficiaireDeletedEvent;
+import net.omaima.beneficiareservice.events.BeneficiaireUpdatedEvent;
 import org.axonframework.commandhandling.CommandHandler;
+import org.axonframework.eventsourcing.EventSourcingHandler;
 import org.axonframework.modelling.command.AggregateIdentifier;
 import org.axonframework.modelling.command.AggregateLifecycle;
 import org.axonframework.spring.stereotype.Aggregate;
